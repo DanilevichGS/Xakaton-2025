@@ -1,0 +1,121 @@
+.chat-container {
+    display: flex;
+    background-color: #f8f8f8;
+    height: 100vh;
+  }
+  
+  .chat-sidebar {
+    width: 250px;
+    background-color: #fff;
+    border-right: 1px solid #ddd;
+    padding: 20px;
+  }
+  
+  .chat-header h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .chat-sections {
+    margin-top: 30px;
+  }
+  
+  .chat-section {
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .chat-section:hover {
+    background-color: #e2e2e2;
+  }
+  
+  .chat-window {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 20px;
+  }
+  
+  .messages {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 20px;
+  }
+  
+  .message {
+    max-width: 80%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  
+  .outgoing {
+    background-color: #3f85ff;
+    color: white;
+    align-self: flex-end;
+  }
+  
+  .incoming {
+    background-color: #f0f0f0;
+    color: #333;
+    align-self: flex-start;
+  }
+  
+  .message-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .message-input input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    background-color: #f8f8f8;
+  }
+  
+  .message-input input:focus {
+    outline: none;
+    border-color: #3f85ff;
+  }
+  
+  .attachments {
+    display: flex;
+  }
+  
+  .attachment-button {
+    background-color: #f0f0f0;
+    padding: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .attachment-button:hover {
+    background-color: #e2e2e2;
+  }
+  
+  .send-button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #3f85ff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .send-button:hover {
+    background-color: #2f6ee2;
+  }
+  

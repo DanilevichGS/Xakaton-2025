@@ -1,0 +1,46 @@
+// Это тупо хардкод пока бэка нету, типо пример данных 
+
+const investmentData = [
+ {
+    id: 1,
+    name: "Андрей Соколов",
+    experience: "10 лет в сфере IT-стартапов. Участвовал в создании нескольких финтех-платформ.",
+    interests: "Технологии, AI, кибербезопасность",
+    budget: "от 1 000 000 ₽ до 5 000 000 ₽",
+    profile: "https://andrey-invests.ru"
+  },
+  {
+    id: 2,
+    name: "Елена Кузнецова",
+    experience: "Опытный инвестор в области экотехнологий. Ранее инвестировала в переработку пластика.",
+    interests: "Экология, переработка, чистая энергия",
+    budget: "500 000 ₽ – 2 000 000 ₽",
+    profile: ""
+  },
+  {
+    id: 3,
+    name: "Михаил Иванов",
+    experience: "",
+    interests: "EdTech, образовательные стартапы",
+    budget: "",
+    profile: "https://mivanov.pro"
+  },
+  {
+    id: 4,
+    name: "Анна Смирнова",
+    experience: "Участвовала в акселераторах и менторила команды стартапов.",
+    interests: "AI, мобильные приложения",
+    budget: "от 2 000 000 ₽",
+    profile: "https://annasmirnova.com"
+  },
+  {
+    id: 5,
+    name: "Игорь Лебедев",
+    experience: "Работаю в венчурном фонде. Основной интерес — B2B решения.",
+    interests: "B2B SaaS, аналитика",
+    budget: "",
+    profile: ""
+  },
+];
+
+export default investmentData;
